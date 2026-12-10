@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Ebrahim
 
-<!--
-**ebrahimElsayd/ebrahimElsayd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build mobile apps with **Flutter and Dart**, and web apps with **TypeScript**. My projects include tools for café operations, education, and commerce.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Web · TypeScript
+
+- [Coffee Manager](https://github.com/ebrahimElsayd/coffee_manager) · Café management web app.
+- [Coffee Web App](https://github.com/ebrahimElsayd/cofee_webApp) · Web app for the coffee project.
+
+### Mobile · Dart
+
+- [Educational Teacher App](https://github.com/ebrahimElsayd/educational_teacherApp) · Mobile app for teachers.
+- [Management App](https://github.com/ebrahimElsayd/managementApp) · Mobile management app.
+- [Pharmacy & Restaurant Admin](https://github.com/ebrahimElsayd/pharmacy_restaurant_admin) · Admin app with a companion [seller app](https://github.com/ebrahimElsayd/pharmacy_restaurant_seller).
+
+[Browse all public repositories](https://github.com/ebrahimElsayd?tab=repositories&type=public)
